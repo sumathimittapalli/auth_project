@@ -1,0 +1,7 @@
+fastapi==0.112.2
+uvicorn[standard]==0.23.2
+sqlalchemy==2.0.20
+psycopg2-binary==2.9.7
+passlib[argon2]
+python-jose==3.3.0
+python-multipart==0.0.6
